@@ -1,0 +1,8 @@
+AddonId: PlayVision_a6f5cd69-c386-47c9-abaf-6c30c656f3ba
+Packages:
+  - Version: 1.0
+    RequiredApiVersion: 6.19.0
+    ReleaseDate: 2026-12-01
+    PackageUrl: https://github.com/salahdinmouk-source/PlayVision/releases/download/v1.0/PlayVision_a6f5cd69-c386-47c9-abaf-6c30c656f3ba_1_0.pext
+    Changelog:
+      - First release
